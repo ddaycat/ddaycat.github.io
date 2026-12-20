@@ -108,7 +108,7 @@
 <body>
 
 <header class="hero">
-  <h1>🐱 封閉測試媒合站</h1>
+  <h1>🧪 封閉測試媒合站</h1>
   <p class="big">湊滿 12 人，連續 14 天，一起過 Google Play 封閉測試</p>
   <p>開發者刊登缺人需求，測試員報名互測。真人、真裝置、每天真的打開用。</p>
 </header>
@@ -119,6 +119,7 @@
   <a href="#tester">我要當測試員</a>
   <a href="#checkin">每日打卡</a>
   <a href="#rules">規則</a>
+  <a href="#service">湊滿服務</a>
   <a href="#share">分享</a>
 </nav>
 
@@ -157,7 +158,7 @@
       <div class="row2">
         <div class="field">
           <label for="l-appName">App 名稱 *</label>
-          <input type="text" id="l-appName" maxlength="60" placeholder="例如：倒數貓 D-Day Cat" required>
+          <input type="text" id="l-appName" maxlength="60" placeholder="例如：我的記帳 App" required>
         </div>
         <div class="field">
           <label for="l-packageName">套件名稱 <span class="hint">（選填）</span></label>
@@ -166,7 +167,7 @@
       </div>
       <div class="field">
         <label for="l-description">簡介 * <span class="hint">（這 App 做什麼、希望測試員幫忙看什麼）</span></label>
-        <textarea id="l-description" maxlength="300" rows="3" placeholder="例如：把生日、旅行、發薪日放上手機桌面的倒數日小工具。希望幫忙確認小工具顯示和新增事件流程。" required></textarea>
+        <textarea id="l-description" maxlength="300" rows="3" placeholder="例如：給上班族的記帳小工具。希望幫忙確認新增支出和報表流程。" required></textarea>
       </div>
       <div class="row2">
         <div class="field">
@@ -278,6 +279,18 @@
       <li><b>掉人要通知</b>：開發者發現人數掉下來，盡快回刊登牆補招，目標多招幾個防退出。</li>
       <li><b>互測要對等</b>：別人幫你測滿 14 天，你也幫對方測滿，不要先畢業就解除安裝。</li>
     </ul>
+  </section>
+
+
+  <section id="service">
+    <h2>🤝 沒時間慢慢湊？湊滿服務</h2>
+    <p class="sub">刊登和互測永遠免費。趕時間、湊不到人、或怕中途掉人的，可以用付費服務，我們幫你把人找齊、盯滿 14 天。</p>
+    <ul class="rules">
+      <li><b>保證湊滿 NT$499／個 App</b>：媒合 12 名以上真人測試員（台灣地區可指定），每日提醒打卡，中途退出免費補人，直到滿 14 天。湊不滿全額退費。</li>
+      <li><b>刊登置頂 NT$99／14 天</b>：你的刊登排在刊登牆最前面，先被測試員看到。</li>
+      <li><b>正式版申請協助 NT$299</b>：幫你整理測試回饋、寫申請正式版時 Google 問的問題（測試方式、回饋、改了什麼）。</li>
+    </ul>
+    <p class="sub">想用服務或先問問看，寫信到 <a href="mailto:ddaycat.cat@gmail.com?subject=%E5%B0%81%E9%96%89%E6%B8%AC%E8%A9%A6%E6%B9%8A%E6%BB%BF%E6%9C%8D%E5%8B%99">ddaycat.cat@gmail.com</a>，附上你的 App 名稱和刊登連結。真人真裝置實際使用，不賣評論、不灌評分、不保證審查結果。</p>
   </section>
 
   <section id="share">
@@ -573,7 +586,7 @@ function renderBoard() {
     el('filter-region').value, el('filter-status').value, today);
   if (state.listings.length === 0) {
     box.innerHTML = '<div class="empty"><div class="big">還沒有人刊登，你來當第一個 🚀</div>' +
-      '不管是倒數貓這種小工具，還是你自己的 App，只要卡在 12 人／14 天，' +
+      '不管你是獨立開發者還是小團隊，只要卡在 12 人／14 天，' +
       '往下填「我要刊登」，測試員就會來找你。</div>';
     return;
   }
